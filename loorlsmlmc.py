@@ -565,7 +565,7 @@ def mlmc(T, r, q, sigma, M, eps, S0, rho, num_assets, batch_size, func_X, func_p
 
 
 # Der Code ist modular aufgesetzt, d.h. alle Kombinationen der binären und Funktions-Parameter sind möglich.
-# Der Parameter "rls_type" ergibt nur Sinn, falls func_batch_pricing==rls_batch_pricing und wird ansonsten irgnoriert. Analog wird "func_batch_pricing" ignoriert, falls func_ls==full_ls.
+# Der Parameter "rls_type" ergibt nur Sinn, falls func_batch_pricing==rls_batch_pricing und wird ansonsten ignoriert. Analog wird "func_batch_pricing" ignoriert, falls func_ls==full_ls.
 # mode=rls ist nicht möglich, da die initiale Regression "normal" und nicht rekursiv gelöst werden muss. Daher muss auch beim rekursiven Ansatz der mode-Parameter spezifiziert werden und wird dann innerhalb der Funktion auf mdoe=rls gesetzt für spätere Iterationen über das gleiche Level.
 
 # einer der Ansätze mit rekursiver Regression:
